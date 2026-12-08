@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Etah Mithai Corner – Sweets, Namkeen &amp; Bakery in Etah, Uttar Pradesh</title>
-<meta name="description" content="Fresh mithai, namkeen and bakery items in Etah, UP. Order for festivals, weddings and everyday. Call or WhatsApp 7638087931.">
+<meta name="description" content="Fresh mithai, namkeen and bakery items in Etah, UP. Order for festivals, weddings and everyday. Visit the shop or send an enquiry online.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Yatra+One&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Bakery","name":"Etah Mithai Corner","telephone":"+917638087931","address":{"@type":"PostalAddress","addressLocality":"Etah","addressRegion":"Uttar Pradesh","addressCountry":"IN"}}
+{"@context":"https://schema.org","@type":"Bakery","name":"Etah Mithai Corner","address":{"@type":"PostalAddress","addressLocality":"Etah","addressRegion":"Uttar Pradesh","addressCountry":"IN"}}
 </script>
 <style>
 :root{
@@ -157,7 +157,6 @@ footer.site a{color:var(--saffron)}
       <p>Fresh sweets, crisp namkeen and warm bakery items, made daily for your family, your festivals and your celebrations.</p>
       <div class="btns">
         <a class="btn" href="#contact">Place an order</a>
-        <a class="btn ghost" href="tel:+917638087931">Call 7638087931</a>
       </div>
     </div>
     <div class="thali" aria-hidden="true">
@@ -178,7 +177,7 @@ footer.site a{color:var(--saffron)}
     <li>Made fresh every day</li>
     <li>Bulk orders for weddings and events</li>
     <li>Pure ghee sweets on request</li>
-    <li>Order by call or WhatsApp</li>
+    <li>Order in the shop or send an enquiry</li>
   </ul>
 </div>
 
@@ -187,15 +186,14 @@ footer.site a{color:var(--saffron)}
     <div>
       <h2>About us</h2>
       <p>Etah Mithai Corner is a neighbourhood sweet and bakery shop in Etah, Uttar Pradesh. We make mithai, namkeen and bakery items the way families here like them: fresh, generous and fairly priced.</p>
-      <p>Whether you need a quarter kilo of jalebi on a Sunday morning or boxes of sweets for a wedding, you can walk in, call, or message us on WhatsApp.</p>
+      <p>Whether you need a quarter kilo of jalebi on a Sunday morning or boxes of sweets for a wedding, you can walk in or send us an enquiry through this website.</p>
     </div>
     <aside class="facts">
       <h3>Shop details</h3>
       <dl>
         <dt>Location</dt><dd>Etah, Uttar Pradesh</dd>
-        <dt>Phone</dt><dd><a href="tel:+917638087931">7638087931</a></dd>
         <dt>Open</dt><dd>Every day, 8:00 am – 9:30 pm</dd>
-        <dt>Orders</dt><dd>Call, WhatsApp or visit the shop</dd>
+        <dt>Orders</dt><dd>Visit the shop or send an enquiry</dd>
       </dl>
     </aside>
   </div>
@@ -244,8 +242,7 @@ footer.site a{color:var(--saffron)}
   <div class="wrap contact">
     <div class="info">
       <h2>Contact us</h2>
-      <p class="lead">Call us, or send your order details and we will reply on WhatsApp.</p>
-      <p><strong>Phone and WhatsApp</strong><a class="big-num" href="tel:+917638087931">7638087931</a></p>
+      <p class="lead">Send your order details below and we will get back to you.</p>
       <p><strong>Address</strong>Etah, Uttar Pradesh, India</p>
       <p><strong>Opening hours</strong>Every day, 8:00 am – 9:30 pm</p>
       <p><a class="btn dark" href="https://www.google.com/maps/search/?api=1&amp;query=Etah+Uttar+Pradesh" target="_blank" rel="noopener">Open in Google Maps</a></p>
@@ -274,7 +271,7 @@ footer.site a{color:var(--saffron)}
       <textarea id="msg" name="msg" rows="4" required></textarea>
       <div class="err" id="msgErr"></div>
 
-      <button class="btn" type="submit">Send on WhatsApp</button>
+      <button class="btn" type="submit">Send enquiry</button>
       <p class="status" id="status" role="status"></p>
     </form>
   </div>
@@ -283,19 +280,16 @@ footer.site a{color:var(--saffron)}
 
 <footer class="site">
   <div class="wrap">
-    <p>© <span id="yr"></span> Etah Mithai Corner, Etah, Uttar Pradesh · <a href="tel:+917638087931">7638087931</a></p>
+    <p>© <span id="yr"></span> Etah Mithai Corner, Etah, Uttar Pradesh</p>
     <p>Website built as a student project for a local business.</p>
   </div>
 </footer>
 
 <div class="callbar">
-  <a href="tel:+917638087931">Call now</a>
-  <a href="https://wa.me/917638087931" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="#contact">Place an order</a>
 </div>
 
 <script>
-const PHONE = "917638087931";
-
 /* Edit this list to change products */
 const products = [
   {n:"Motichoor laddoo", c:"mithai", e:"🍬", d:"Soft, fine boondi laddoo in pure ghee."},
@@ -316,9 +310,8 @@ function render(cat){
   products.filter(p => cat === "all" || p.c === cat).forEach(p => {
     const el = document.createElement("article");
     el.className = "item";
-    const msg = encodeURIComponent("Hello, I want to order: " + p.n);
     el.innerHTML = '<div class="em" aria-hidden="true">' + p.e + '</div><h3>' + p.n + '</h3><p>' + p.d +
-      '</p><a href="https://wa.me/' + PHONE + '?text=' + msg + '" target="_blank" rel="noopener">Ask on WhatsApp</a>';
+      '</p><a href="#contact">Enquire about this</a>';
     grid.appendChild(el);
   });
 }
@@ -337,7 +330,7 @@ menuBtn.addEventListener("click", () => {
 });
 nav.addEventListener("click", e => { if (e.target.tagName === "A") { nav.classList.remove("open"); menuBtn.setAttribute("aria-expanded", "false"); } });
 
-/* Form -> WhatsApp */
+/* Enquiry form: checks the fields and shows a confirmation */
 document.getElementById("orderForm").addEventListener("submit", e => {
   e.preventDefault();
   const name = document.getElementById("name").value.trim();
@@ -349,9 +342,7 @@ document.getElementById("orderForm").addEventListener("submit", e => {
   set("phoneErr", /^[6-9]\d{9}$/.test(phone) ? "" : "Enter a valid 10-digit mobile number.");
   set("msgErr", msg ? "" : "Tell us what you need.");
   if (!name || !/^[6-9]\d{9}$/.test(phone) || !msg) return;
-  const text = "Hello, my name is " + name + " (" + phone + ").\nI need: " + type + "\n" + msg;
-  window.open("https://wa.me/" + PHONE + "?text=" + encodeURIComponent(text), "_blank", "noopener");
-  document.getElementById("status").textContent = "Opening WhatsApp with your message. Press send there to finish.";
+  set("status", "Thank you, " + name + ". Your enquiry for " + type.toLowerCase() + " has been noted. We will contact you on " + phone + ".");
   e.target.reset();
 });
 
